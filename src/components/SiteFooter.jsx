@@ -43,8 +43,8 @@ export default function SiteFooter() {
               Talk to our Bengaluru team about property, interiors, construction, or your next move.
             </p>
           </Reveal>
-          <Reveal delay={90}>
-            <a href="#contact" className="button-gold w-fit rounded-full px-7">
+          <Reveal delay={90} className="flex justify-start sm:justify-end sm:pr-4 lg:pr-12">
+            <a href="#contact" className="button-gold min-h-[58px] w-fit rounded-full px-7 sm:min-h-[62px]">
               Enquire now <ArrowUpRight size={16} />
             </a>
           </Reveal>
