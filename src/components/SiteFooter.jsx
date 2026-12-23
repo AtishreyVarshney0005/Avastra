@@ -101,7 +101,7 @@ export default function SiteFooter() {
             <a href="tel:+918296863331" className="mt-5 inline-flex items-center gap-3 text-sm font-semibold text-ivory transition-colors hover:text-gold">
               <Phone size={19} className="shrink-0 text-gold" /> +91 82968 63331
             </a>
-            <a href="https://wa.me/918296863331" target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-full border border-gold/70 px-4 text-[0.72rem] font-semibold text-ivory transition-colors hover:bg-gold hover:text-emerald">
+            <a href={`https://wa.me/918296863331?text=${encodeURIComponent("Hello Avastra Asset, I would like to discuss a property requirement. Please share the next steps.")}`} target="_blank" rel="noreferrer" className="mt-5 inline-flex min-h-12 items-center gap-3 rounded-full border border-gold/70 px-4 text-[0.72rem] font-semibold text-ivory transition-colors hover:bg-gold hover:text-emerald">
               <MessageCircle size={18} className="text-gold" /> Chat on WhatsApp <ArrowUpRight size={15} />
             </a>
           </Reveal>

@@ -18,6 +18,8 @@ import Reveal from "./Reveal.jsx";
 
 const phone = "+91 82968 63331";
 const whatsappUrl = "https://wa.me/918296863331";
+const generalWhatsAppMessage = "Hello Avastra Asset, I would like to discuss a property requirement. Please share the next steps.";
+const generalWhatsAppUrl = `${whatsappUrl}?text=${encodeURIComponent(generalWhatsAppMessage)}`;
 const serviceOptions = [
   "Subletting",
   "Interior design",
@@ -201,7 +203,7 @@ export default function ContactSection() {
                 <span className="mt-1 block text-sm font-semibold text-emerald">Bengaluru, Karnataka, India</span>
               </span>
             </div>
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" className="group flex items-center gap-4 rounded-full border border-gold/25 bg-white/75 px-3 py-2.5 shadow-[0_8px_24px_rgba(32,40,39,0.06)] transition duration-300 hover:-translate-y-0.5 hover:border-gold/60 hover:shadow-[0_12px_28px_rgba(7,59,53,0.1)]">
+            <a href={generalWhatsAppUrl} target="_blank" rel="noreferrer" className="group flex items-center gap-4 rounded-full border border-gold/25 bg-white/75 px-3 py-2.5 shadow-[0_8px_24px_rgba(32,40,39,0.06)] transition duration-300 hover:-translate-y-0.5 hover:border-gold/60 hover:shadow-[0_12px_28px_rgba(7,59,53,0.1)]">
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-emerald text-gold shadow-[0_5px_14px_rgba(7,59,53,0.18)] transition-transform duration-300 group-hover:scale-105">
                 <MessageSquareText size={18} strokeWidth={1.6} />
               </span>
