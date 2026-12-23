@@ -77,10 +77,6 @@ export default function SiteHeader() {
           ))}
         </nav>
 
-        <a href="#contact" className="button-gold site-header-cta hidden h-[48px] min-h-0 rounded-full px-7 text-[0.64rem] lg:inline-flex">
-          Enquire now <ArrowUpRight size={14} strokeWidth={1.8} />
-        </a>
-
         <button
           type="button"
           className="inline-flex h-11 w-11 items-center justify-center border border-emerald/15 text-emerald lg:hidden"
@@ -110,9 +106,6 @@ export default function SiteHeader() {
                 {label}
               </a>
             ))}
-            <a href="#contact" onClick={closeMenu} className="button-gold mt-2 justify-center">
-              Enquire now <ArrowUpRight size={14} />
-            </a>
           </Motion.nav>
         )}
       </AnimatePresence>
