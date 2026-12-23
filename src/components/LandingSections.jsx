@@ -26,8 +26,8 @@ const services = [
     icon: House,
     title: "Subletting",
     copy: "Thoughtful support for finding the right fit between a space and the people who will make it theirs.",
-    image: "photo-1600607687920-4e2a09cf159d",
-    alt: "Illustrative modern residential interior",
+    image: "photo-1560448204-e02f11c3d0e2",
+    alt: "Illustrative modern apartment interior",
   },
   {
     number: "02",
@@ -191,7 +191,7 @@ export default function LandingSections() {
                 className="image-cover"
               />
             </div>
-            <div className="absolute -bottom-5 left-5 flex min-w-[270px] items-center gap-4 rounded-[12px] border border-emerald/5 bg-white px-5 py-4 shadow-[0_14px_36px_rgba(32,40,39,0.12)] sm:left-10">
+            <div className="flip-flop-tag absolute -bottom-14 left-5 flex min-w-[270px] items-center gap-4 rounded-[12px] border border-emerald/5 bg-white px-5 py-4 shadow-[0_14px_36px_rgba(32,40,39,0.12)] sm:left-10">
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#edf2ed] text-jade">
                 <MapPin size={20} strokeWidth={1.8} />
               </span>
@@ -200,7 +200,7 @@ export default function LandingSections() {
                 <p className="mt-1 text-[0.58rem] font-bold uppercase tracking-[0.13em] text-charcoal/65">Bengaluru, Karnataka</p>
               </span>
             </div>
-            <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/70 bg-white/95 px-4 py-2.5 text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-emerald shadow-sm">
+            <div className="flip-flop-tag absolute left-5 -top-7 flex items-center gap-2 rounded-full border border-white/70 bg-white/95 px-4 py-2.5 text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-emerald shadow-sm">
               <Building2 size={14} strokeWidth={1.8} />
               Illustrative image
             </div>

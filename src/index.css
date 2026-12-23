@@ -260,6 +260,22 @@ textarea:focus-visible {
   scale: 1.035;
 }
 
+.flip-flop-tag {
+  transform-origin: center;
+  animation: flip-flop 3.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes flip-flop {
+  0%,
+  100% {
+    transform: perspective(600px) rotateY(-4deg) translateY(0);
+  }
+  50% {
+    transform: perspective(600px) rotateY(4deg) translateY(-3px);
+  }
+}
+
 .image-cover {
   width: 100%;
   height: 100%;
