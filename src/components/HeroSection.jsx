@@ -103,7 +103,7 @@ export default function HeroSection() {
             className={`flex flex-1 items-center justify-center gap-3 py-4 text-ivory/90 transition-colors hover:text-gold ${index < 3 ? "border-r border-white/15" : ""}`}
           >
             <Icon size={25} strokeWidth={1.5} className="shrink-0 text-gold" />
-            <span className="whitespace-nowrap text-[0.78rem] font-semibold">{label}</span>
+            <span className="whitespace-nowrap text-[0.78rem] font-bold">{label}</span>
           </a>
         ))}
       </div>

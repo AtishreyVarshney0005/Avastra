@@ -77,7 +77,7 @@ const properties = [
   {
     number: "03",
     title: "Sale & subletting",
-    type: "For property owners",
+    type: "For property owner",
     icon: KeyRound,
     image: "photo-1600047509807-ba8f99d2cdde",
     alt: "Illustrative residential property exterior",
@@ -226,7 +226,7 @@ export default function LandingSections() {
               Spaces shape how we live,<br className="hidden xl:block" /> work and grow.
             </h2>
             <p className="relative mt-7 max-w-[650px] text-sm leading-7 text-charcoal/75">
-              Avastra Asset brings four connected property services under one roof: subletting, interior design, construction and property sale. We work with homeowners, property owners, tenants and businesses across Bengaluru.
+              Avastra Asset brings four connected property services under one roof: <strong>subletting</strong>, <strong>interior design</strong>, <strong>construction</strong> and <strong>property sale</strong>. We work with homeowners, property owners, tenants and businesses across Bengaluru.
             </p>
             <p className="relative mt-4 max-w-[650px] text-sm leading-7 text-charcoal/75">
               Whether you are looking for a space or planning a project, we start with a conversation about what matters to you.
@@ -362,8 +362,8 @@ export default function LandingSections() {
                     <Icon size={27} strokeWidth={1.6} />
                   </span>
                   <div className="relative flex flex-1 flex-col px-6 pb-6 pt-10 sm:px-7">
-                    <p className="text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-jade">{type}</p>
-                    <h3 className="mt-2 text-xl font-bold tracking-[-0.045em] text-emerald">{title}</h3>
+                    <p className="text-[0.58rem] font-semibold tracking-[0.16em] text-jade">{type}</p>
+                    <h3 className="mt-2 text-xl font-[900] tracking-[-0.045em] text-emerald">{title}</h3>
                     <p className="mt-3 text-xs leading-6 text-charcoal/65">{description}</p>
                     <div className="mt-auto flex items-end justify-between pt-5">
                       <a href="#contact" className="inline-flex items-center gap-2 text-[0.62rem] font-semibold uppercase tracking-[0.15em] text-jade transition-colors hover:text-emerald">
